@@ -1,0 +1,13 @@
+{
+  "schema": "rulesetproof.policy.v1",
+  "name": "rp111-opaque-multi",
+  "forcePush": {
+    "mode": "opaque"
+  },
+  "statusChecks": {
+    "required": "opaque"
+  },
+  "conversation": {
+    "resolution": "opaque"
+  }
+}

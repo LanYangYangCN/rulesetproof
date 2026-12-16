@@ -1,0 +1,10 @@
+{
+  "schema": "rulesetproof.policy.v1",
+  "name": "masked-admin-by-forcepush",
+  "forcePush": {
+    "mode": "allowed"
+  },
+  "admins": {
+    "enforced": false
+  }
+}

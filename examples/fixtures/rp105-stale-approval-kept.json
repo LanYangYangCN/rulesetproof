@@ -1,0 +1,7 @@
+{
+  "schema": "rulesetproof.policy.v1",
+  "name": "rp105-stale-approval-kept",
+  "reviews": {
+    "staleDismissal": "keep"
+  }
+}

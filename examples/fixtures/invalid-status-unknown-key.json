@@ -1,0 +1,9 @@
+{
+  "schema": "rulesetproof.policy.v1",
+  "name": "invalid-status-unknown-key",
+  "statusChecks": {
+    "required": true,
+    "strict": true,
+    "contexts": []
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "schema": "rulesetproof.policy.v1",
+  "name": "dormant-strict-by-checks-off",
+  "statusChecks": {
+    "required": false,
+    "strict": false
+  }
+}

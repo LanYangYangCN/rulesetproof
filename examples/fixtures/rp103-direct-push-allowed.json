@@ -1,0 +1,7 @@
+{
+  "schema": "rulesetproof.policy.v1",
+  "name": "rp103-direct-push-allowed",
+  "directPush": {
+    "mode": "allowed"
+  }
+}

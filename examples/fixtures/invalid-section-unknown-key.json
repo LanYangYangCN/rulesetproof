@@ -1,0 +1,8 @@
+{
+  "schema": "rulesetproof.policy.v1",
+  "name": "invalid-section-unknown-key",
+  "forcePush": {
+    "mode": "blocked",
+    "force": true
+  }
+}

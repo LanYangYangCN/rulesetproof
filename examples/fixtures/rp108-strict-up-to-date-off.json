@@ -1,0 +1,7 @@
+{
+  "schema": "rulesetproof.policy.v1",
+  "name": "rp108-strict-up-to-date-off",
+  "statusChecks": {
+    "strict": false
+  }
+}

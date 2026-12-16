@@ -1,0 +1,28 @@
+{
+  "schema": "rulesetproof.policy.v1",
+  "name": "multi-bypass-all",
+  "forcePush": {
+    "mode": "allowed"
+  },
+  "deletion": {
+    "mode": "allowed"
+  },
+  "directPush": {
+    "mode": "allowed"
+  },
+  "reviews": {
+    "required": "disabled",
+    "staleDismissal": "keep",
+    "codeowners": false
+  },
+  "statusChecks": {
+    "required": false,
+    "strict": false
+  },
+  "conversation": {
+    "resolution": false
+  },
+  "admins": {
+    "enforced": false
+  }
+}

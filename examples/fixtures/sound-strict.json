@@ -1,0 +1,28 @@
+{
+  "schema": "rulesetproof.policy.v1",
+  "name": "sound-strict",
+  "forcePush": {
+    "mode": "blocked"
+  },
+  "deletion": {
+    "mode": "blocked"
+  },
+  "directPush": {
+    "mode": "pr-only"
+  },
+  "reviews": {
+    "required": "enabled",
+    "staleDismissal": "dismiss",
+    "codeowners": true
+  },
+  "statusChecks": {
+    "required": true,
+    "strict": true
+  },
+  "conversation": {
+    "resolution": true
+  },
+  "admins": {
+    "enforced": true
+  }
+}

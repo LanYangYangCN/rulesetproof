@@ -1,0 +1,10 @@
+{
+  "schema": "rulesetproof.policy.v1",
+  "name": "unsafe-plus-opaque",
+  "deletion": {
+    "mode": "allowed"
+  },
+  "forcePush": {
+    "mode": "opaque"
+  }
+}

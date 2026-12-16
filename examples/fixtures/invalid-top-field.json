@@ -1,0 +1,7 @@
+{
+  "schema": "rulesetproof.policy.v1",
+  "name": "invalid-top-field",
+  "bypass": {
+    "mode": "none"
+  }
+}
